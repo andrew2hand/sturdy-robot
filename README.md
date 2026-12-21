@@ -1,0 +1,1 @@
+Hello, I’m Andrew. This project documents my journey of self-learning embedded systems and robotics, covering everything from the basics to advanced-level topics. It also includes my own practical experiments and research.
